@@ -12,7 +12,7 @@ Listed below are the currently identified data types:
 | [UInt32 or Int32?](https://github.com/KhaosVoid/BMSSV/wiki/UInt32-or-Int32%3F-SaveDataEntry) | ```1D 4F 06 0F 13 3F 1E 29``` |
 | [Boolean](https://github.com/KhaosVoid/BMSSV/wiki/Boolean-SaveDataEntry) | ```2B 1A 8B 33 DE 7B 0C 6A``` |
 | [Tuple<UInt32, String, String[]>[]](https://github.com/KhaosVoid/BMSSV/wiki/Tuple(UInt32,-String,-String%5B%5D)%5B%5D-SaveDataEntry) | ```4D E6 1C A4 71 BE DC D2``` |
-| Dictionary<string, Tuple<string, Point?>[]><br />Used in:<br />&emsp;MINIMAP:GlobalIcons | ```F0 58 F8 69 AB 5A 36 F9``` |
+| [Dictionary<String, Tuple<String, Point>[]>](https://github.com/KhaosVoid/BMSSV/wiki/Dictionary(String,-Tuple(String,-Point%3F)%5B%5D)-SaveDataEntry) | ```F0 58 F8 69 AB 5A 36 F9``` |
 | Tuple<Point?, Point?> | ```BD AA 54 36 5A E5 50 F4``` |
 | Vector or Enum?<br />Used in:<br />&emsp;MINIMAP:DoneMapTutos | ```7E C5 E3 B4 F4 3F 87 24``` |
 | KeyValuePair<String, KeyValuePair<String, Boolean>><br />Used in:<br />&emsp;GAME_PROGRESS | ```F6 EA 0D BA 9B F7 34 BF``` |
