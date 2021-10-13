@@ -13,7 +13,7 @@ A SaveDataEntry whose value contains a Tuple array consisting of Tuples with thr
 | Name      | Length     | Data Type                               |
 |:--------- |:----------:|:---------------------------------------:|
 | Name      | ```0x??``` | ```String```                            |
-| Data Type | ```0x08``` | ```UInt32```                            |
+| Data Type | ```0x08``` | ```UInt64```                            |
 | Count     | ```0x04``` | ```UInt32```                            |
 | Value     | ```0x??``` | ```Tuple<UInt32, String, String[]>[]``` |
 
