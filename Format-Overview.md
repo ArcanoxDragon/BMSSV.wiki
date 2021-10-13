@@ -56,4 +56,4 @@ A SaveDataEntry can vary based on its Data Type. Below is an example of the basi
 | Data Type | ```0x08``` | ```UInt64``` |
 | Data      | ```0x??``` | ```byte[]``` |
 
-The Known Data Types page lists the known data types and their expected formats.
+See Known Data Types for a complete list.
