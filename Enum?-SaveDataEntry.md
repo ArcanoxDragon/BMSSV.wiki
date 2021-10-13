@@ -8,7 +8,7 @@ A SaveDataEntry whose value is not currently known. It may be an Enum definition
 | Name             | Length     | Data Type      |
 |:---------------- |:----------:|:--------------:|
 | Name             | ```0x??``` | ```String```   |
-| Data Type        | ```0x08``` | ```UInt32```   |
+| Data Type        | ```0x08``` | ```UInt64```   |
 | Count            | ```0x04``` | ```UInt32```   |
 | Value            | ```0x??``` | ```UInt32[]``` |
 
