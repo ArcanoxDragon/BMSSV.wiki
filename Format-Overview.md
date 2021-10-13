@@ -6,9 +6,9 @@ See also:
 ## File Format
 | Name                | Length     | Data Type    |
 |:------------------- |:----------:|:------------:|
-| Header              | ```0x20``` | ```byte[]``` |
+| Header              | ```0x20``` | ```Byte[]``` |
 | SaveDataGroup Count | ```0x04``` | ```UInt32``` |
-| SaveDataGroup[]     | ```0x??``` | ```byte[]``` |
+| SaveDataGroup[]     | ```0x??``` | ```Byte[]``` |
 
 <br />
 
@@ -17,10 +17,10 @@ The header is 32 bytes long. The first 8 bytes seem to be some kind of ID. The r
 
 | Name    | Length     | Data Type     |
 |:------- |:----------:|:-------------:|
-| ID      | ```0x08``` | ```byte[]```  |
-| Unknown | ```0x0C``` | ```byte[]```  |
+| ID      | ```0x08``` | ```Byte[]```  |
+| Unknown | ```0x0C``` | ```Byte[]```  |
 | Index?  | ```0x04``` | ```UInt32?``` |
-| Unknown | ```0x08``` | ```byte[]```  |
+| Unknown | ```0x08``` | ```Byte[]```  |
 
 <br />
 
@@ -30,9 +30,9 @@ A SaveDataGroup is the top-level group that typically contains one SaveDataConta
 | Name                    | Length     | Data Type    |
 |:----------------------- |:----------:|:------------:|
 | SaveDataContainer Count | ```0x04``` | ```UInt32``` |
-| Name                    | ```0x??``` | ```string``` |
+| Name                    | ```0x??``` | ```String``` |
 | Data Type               | ```0x08``` | ```UInt64``` |
-| SaveDataContainer[]     | ```0x??``` | ```byte[]``` |
+| SaveDataContainer[]     | ```0x??``` | ```Byte[]``` |
 
 <br />
 
@@ -43,7 +43,7 @@ A SaveDataContainer is what actually houses the array of data entries. While it 
 |:------------------- |:----------:|:------------:|
 | SaveDataEntry Count | ```0x04``` | ```UInt32``` |
 | Data Type           | ```0x08``` | ```UInt64``` |
-| SaveDataEntry[]     | ```0x??``` | ```byte[]``` |
+| SaveDataEntry[]     | ```0x??``` | ```Byte[]``` |
 
 <br />
 
@@ -52,8 +52,8 @@ A SaveDataEntry can vary based on its Data Type. Below is an example of the basi
 
 | Name      | Length     | Data Type    |
 |:--------- |:----------:|:------------:|
-| Name      | ```0x??``` | ```string``` |
+| Name      | ```0x??``` | ```String``` |
 | Data Type | ```0x08``` | ```UInt64``` |
-| Data      | ```0x??``` | ```byte[]``` |
+| Data      | ```0x??``` | ```Byte[]``` |
 
 See [Known Data Types](https://github.com/KhaosVoid/BMSSV/wiki/Known-Data-Types) for a complete list.
