@@ -3,7 +3,7 @@ A SaveDataEntry whose value contains a 4-byte UInt32 or Int32 value. The name is
 | Name      | Length     | Data Type              |
 |:--------- |:----------:|:----------------------:|
 | Name      | ```0x??``` | ```String```           |
-| Data Type | ```0x08``` | ```UInt32```           |
+| Data Type | ```0x08``` | ```UInt64```           |
 | Value     | ```0x04``` | ```UInt32 or Int32?``` |
 
 <br />
