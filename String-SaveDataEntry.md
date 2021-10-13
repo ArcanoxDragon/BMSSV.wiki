@@ -3,7 +3,7 @@ A SaveDataEntry whose value contains a null-terminated string. The name is null-
 | Name      | Length     | Data Type    |
 |:--------- |:----------:|:------------:|
 | Name      | ```0x??``` | ```String``` |
-| Data Type | ```0x08``` | ```UInt32``` |
+| Data Type | ```0x08``` | ```UInt64``` |
 | Value     | ```0x??``` | ```String``` |
 
 <br />
