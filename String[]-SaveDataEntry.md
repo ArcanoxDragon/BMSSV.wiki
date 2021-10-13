@@ -19,4 +19,3 @@ A SaveDataEntry whose value contains a null-terminated string array. The values 
  00000030    63 65 00 50 72 6F 70 48 79 70 65 72 42 65 61 6D    ce.PropHyperBeam
  00000040    00                                                 .
 ```
-
