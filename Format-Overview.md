@@ -57,3 +57,8 @@ A SaveDataEntry can vary based on its Data Type. Below is an example of the basi
 | Data      | ```0x??``` | ```Byte[]``` |
 
 See [Known Data Types](https://github.com/KhaosVoid/BMSSV/wiki/Known-Data-Types) for a complete list.
+
+<br />
+
+## Footer
+The footer is 12 bytes long with a value of `48 C4 21 8C 5F 99 59 70 00 00 00 00`. The footer is the same in common.bmssv, pkprfl.bmssv, and samus.bmssv. It is not present in userdata.bmssv.
