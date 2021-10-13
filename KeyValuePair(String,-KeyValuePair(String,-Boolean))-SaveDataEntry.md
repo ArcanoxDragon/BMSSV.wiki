@@ -7,7 +7,7 @@ A SaveDataEntry whose value is a KeyValuePair whose key is a String and value is
 | Name      | Length     | Data Type                           |
 |:--------- |:----------:|:----------------------------------- |
 | Name      | ```0x??``` | ```String```                        |
-| Data Type | ```0x08``` | ```UInt32```                        |
+| Data Type | ```0x08``` | ```UInt64```                        |
 | Key       | ```0x??``` | ```String```                        |
 | Value     | ```0x??``` | ```KeyValuePair<String, Boolean>``` |
 
@@ -15,7 +15,7 @@ A SaveDataEntry whose value is a KeyValuePair whose key is a String and value is
 | Name            | Length     | Data Type     |
 |:--------------- |:----------:|:------------- |
 | Key             | ```0x??``` | ```String```  |
-| Value Data Type | ```0x08``` | ```UInt32```  |
+| Value Data Type | ```0x08``` | ```UInt64```  |
 | Value           | ```0x01``` | ```Boolean``` |
 
 <br />
