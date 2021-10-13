@@ -1,7 +1,7 @@
 Outlines the overall format for the file, SaveDataGroup, SaveDataContainer, and SaveDataEntries.
 
 See also:
-* Known Data Types
+* [Known Data Types](https://github.com/KhaosVoid/BMSSV/wiki/Known-Data-Types)
 
 ## File Format
 | Name                | Length     | Data Type    |
@@ -56,4 +56,4 @@ A SaveDataEntry can vary based on its Data Type. Below is an example of the basi
 | Data Type | ```0x08``` | ```UInt64``` |
 | Data      | ```0x??``` | ```byte[]``` |
 
-See Known Data Types for a complete list.
+See [Known Data Types](https://github.com/KhaosVoid/BMSSV/wiki/Known-Data-Types) for a complete list.
