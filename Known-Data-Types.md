@@ -3,8 +3,8 @@ Listed below are the currently identified data types:
 
 | Data Type         | Byte Value                    |
 |:----------------- |:----------------------------- |
-| SaveDataGroup     | ```BD 14 06 45 6F 93 A3 F7``` |
-| SaveDataContainer | ```ED 21 C6 2C 3C 8D 27 D7``` |
+| [SaveDataGroup](https://github.com/KhaosVoid/BMSSV/wiki/Format-Overview#savedatagroup-format) | ```BD 14 06 45 6F 93 A3 F7``` |
+| [SaveDataContainer](https://github.com/KhaosVoid/BMSSV/wiki/Format-Overview#savedatacontainer-format) | ```ED 21 C6 2C 3C 8D 27 D7``` |
 | String[]          | ```25 E0 94 78 B1 D2 6A CF``` |
 | String            | ```E0 D4 E7 13 F7 81 97 79``` |
 | Single (float32)  | ```51 8A D6 5E BA 59 74 93``` |
