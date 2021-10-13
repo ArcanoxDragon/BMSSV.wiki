@@ -10,7 +10,7 @@ Listed below are the currently identified data types:
 | [Single (float32)](https://github.com/KhaosVoid/BMSSV/wiki/Single-(float32)-SaveDataEntry)  | ```51 8A D6 5E BA 59 74 93``` |
 | [UInt32 or Int32?](https://github.com/KhaosVoid/BMSSV/wiki/UInt32-or-Int32%3F-SaveDataEntry)  | ```D6 AC 6C D7 94 D8 7C B9``` |
 | [UInt32 or Int32?](https://github.com/KhaosVoid/BMSSV/wiki/UInt32-or-Int32%3F-SaveDataEntry)  | ```1D 4F 06 0F 13 3F 1E 29``` |
-| Boolean           | ```2B 1A 8B 33 DE 7B 0C 6A``` |
+| [Boolean](https://github.com/KhaosVoid/BMSSV/wiki/Boolean-SaveDataEntry)           | ```2B 1A 8B 33 DE 7B 0C 6A``` |
 | Tuple<UInt32, String, String[]>[]<br />Used in:<br />&emsp;MISSION_LOG:EventsList<br />&emsp;MISSION_LOG:TutosList | ```4D E6 1C A4 71 BE DC D2``` |
 | Dictionary<string, Tuple<string, Point?>[]><br />Used in:<br />&emsp;MINIMAP:GlobalIcons | ```F0 58 F8 69 AB 5A 36 F9``` |
 | Tuple<Point?, Point?> | ```BD AA 54 36 5A E5 50 F4``` |
