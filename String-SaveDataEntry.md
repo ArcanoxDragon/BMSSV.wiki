@@ -4,4 +4,4 @@ A SaveDataEntry whose value contains a null-terminated string. The name is null-
 |:--------- |:----------:|:------------:|
 | Name      | ```0x??``` | ```string``` |
 | Data Type | ```0x08``` | ```UInt32``` |
-| String    | ```0x??``` | ```string``` |
+| Value     | ```0x??``` | ```string``` |
