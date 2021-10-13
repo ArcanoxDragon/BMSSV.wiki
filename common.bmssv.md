@@ -23,7 +23,7 @@ This group contains a variety of information, ranging from game version and buil
 <br />
 
 ## GAME_PROGRESS
-This group has a few flags, but some of them are useful, such as the number of E.M.M.I. units defeated, if Quiet Robe has been met, if the Quarantine chamber has been opened, and of World teleporting is enabled.
+This group has a few flags, but some of them are useful, such as the number of E.M.M.I. units defeated, if Quiet Robe has been met, if the Quarantine chamber has been opened, and if World teleporting is enabled.
 
 <br />
 
