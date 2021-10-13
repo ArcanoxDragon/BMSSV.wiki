@@ -2,6 +2,6 @@ A SaveDataEntry whose value contains a 4-byte Uint32 or Int32 value. The name is
 
 | Name      | Length     | Data Type              |
 |:--------- |:----------:|:----------------------:|
-| Name      | ```0x??``` | ```string```           |
+| Name      | ```0x??``` | ```String```           |
 | Data Type | ```0x08``` | ```UInt32```           |
 | Value     | ```0x04``` | ```UInt32 or Int32?``` |
