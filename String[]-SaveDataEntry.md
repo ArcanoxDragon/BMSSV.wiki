@@ -3,7 +3,7 @@ A SaveDataEntry whose value contains a null-terminated string array. The values 
 | Name      | Length     | Data Type      |
 |:--------- |:----------:|:--------------:|
 | Name      | ```0x??``` | ```String```   |
-| Data Type | ```0x08``` | ```UInt32```   |
+| Data Type | ```0x08``` | ```UInt64```   |
 | Count     | ```0x04``` | ```UInt32```   |
 | Value     | ```0x??``` | ```String[]``` |
 
