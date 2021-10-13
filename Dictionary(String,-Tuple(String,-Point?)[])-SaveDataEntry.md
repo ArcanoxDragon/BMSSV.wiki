@@ -28,9 +28,9 @@ A SaveDataEntry whose value contains a Dictionary whose key is a string and valu
 | Name             | Length     | Data Type    |
 |:---------------- |:----------:|:------------:|
 | Count            | ```0x04``` | ```UInt32``` |
-| Tuple Value 1 ID | ```0x08``` | ```UInt32``` |
+| Tuple Value 1 ID | ```0x08``` | ```UInt64``` |
 | Tuple Value 1    | ```0x??``` | ```String``` |
-| Tuple Value 2 ID | ```0x08``` | ```UInt32``` |
+| Tuple Value 2 ID | ```0x08``` | ```UInt64``` |
 | Tuple Value 2    | ```0x08``` | ```Point```  |
 
 ### Point
