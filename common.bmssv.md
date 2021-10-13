@@ -1,6 +1,6 @@
 The common.bmssv file is mainly responsible for recording player game progress. The file can contain the following SaveDataGroups in no particular order:
 
-## PLAYER SaveDataGroup
+## PLAYER
 This group stores the location data for the player. This data is comprised of:
 * LevelID (always "c10_samus")
 * ScenarioID (current area)
