@@ -3,7 +3,7 @@ A SaveDataEntry whose value contains a single byte that represents a boolean val
 | Name      | Length     | Data Type     |
 |:--------- |:----------:|:-------------:|
 | Name      | ```0x??``` | ```String```  |
-| Data Type | ```0x08``` | ```UInt32```  |
+| Data Type | ```0x08``` | ```UInt64```  |
 | Value     | ```0x01``` | ```Boolean``` |
 
 <br />
