@@ -13,7 +13,7 @@ Listed below are the currently identified data types:
 | [Boolean](https://github.com/KhaosVoid/BMSSV/wiki/Boolean-SaveDataEntry) | ```2B 1A 8B 33 DE 7B 0C 6A``` |
 | [Tuple<UInt32, String, String[]>[]](https://github.com/KhaosVoid/BMSSV/wiki/Tuple(UInt32,-String,-String%5B%5D)%5B%5D-SaveDataEntry) | ```4D E6 1C A4 71 BE DC D2``` |
 | [Dictionary<String, Tuple<String, Point>[]>](https://github.com/KhaosVoid/BMSSV/wiki/Dictionary(String,-Tuple(String,-Point%3F)%5B%5D)-SaveDataEntry) | ```F0 58 F8 69 AB 5A 36 F9``` |
-| Tuple<Point?, Point?> | ```BD AA 54 36 5A E5 50 F4``` |
+| [Tuple<Point, Point>](https://github.com/KhaosVoid/BMSSV/wiki/Tuple(Point,-Point)-SaveDataEntry) | ```BD AA 54 36 5A E5 50 F4``` |
 | Vector or Enum?<br />Used in:<br />&emsp;MINIMAP:DoneMapTutos | ```7E C5 E3 B4 F4 3F 87 24``` |
 | KeyValuePair<String, KeyValuePair<String, Boolean>><br />Used in:<br />&emsp;GAME_PROGRESS | ```F6 EA 0D BA 9B F7 34 BF``` |
 
