@@ -3,6 +3,7 @@ This section outlines the currently known data structure and data types for each
 A new addition for this title is a fourth folder called "userdata". Inside, it has one file named "userdata.bmssv". It is not currently known what its purpose is.
 
 * [Format Overview](https://github.com/KhaosVoid/BMSSV/wiki/Format-Overview)
+  * [Known Data Types](https://github.com/KhaosVoid/BMSSV/wiki/Known-Data-Types)
 * [common.bmssv](https://github.com/KhaosVoid/BMSSV/wiki/common.bmssv)
 * pkprfl.bmssv
 * samus.bmssv
