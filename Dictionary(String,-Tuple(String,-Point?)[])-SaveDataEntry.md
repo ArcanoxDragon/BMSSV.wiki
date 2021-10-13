@@ -12,10 +12,10 @@ A SaveDataEntry whose value contains a Dictionary whose key is a string and valu
 | Value     | ```0x??``` | ```KeyValuePair<String, Tuple<String, Point>[]>[]``` |
 
 ### KeyValuePair<String, Tuple<String, Point>[]>
-| Name  | Length     | Data Type    |
-|:----- |:----------:|:------------:|
-| Key   | ```0x??``` | ```String``` |
-| Value | ```0x??``` | ```Byte[]``` |
+| Name  | Length     | Data Type                    |
+|:----- |:----------:|:---------------------------- |
+| Key   | ```0x??``` | ```String```                 |
+| Value | ```0x??``` | ```Tuple<String, Point>[]``` |
 
 
 ### Tuple<String, Point>[]
