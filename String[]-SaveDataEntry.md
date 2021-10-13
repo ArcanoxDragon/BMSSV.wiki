@@ -5,4 +5,4 @@ A SaveDataEntry whose value contains a null-terminated string array. The values 
 | Name      | ```0x??``` | ```string```   |
 | Data Type | ```0x08``` | ```UInt32```   |
 | Count     | ```0x04``` | ```UInt32```   |
-| String[]  | ```0x??``` | ```string[]``` |
+| Value     | ```0x??``` | ```string[]``` |
