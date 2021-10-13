@@ -28,3 +28,16 @@ A SaveDataEntry whose value is a Tuple consisting of two value types: Point and 
 |:---- |:----------:|:------------:|
 | X    | ```0x04``` | ```UInt32``` |
 | Y    | ```0x04``` | ```UInt32``` |
+
+<br />
+
+## Sample Data
+```
+ Offset      00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F    Decoded Text
+=================================================================================
+ 00000000    4D 49 4E 49 4D 41 50 3A 41 72 65 61 42 6F 78 5B    MINIMAP:AreaBox[
+ 00000010    73 30 31 30 5F 63 61 76 65 5D 00 BD AA 54 36 5A    s010_cave].½ªT6Z
+ 00000020    E5 50 F4 02 00 00 00 12 96 85 4B 5C 53 0F AF 00    åPô.....–…K\S.¯.
+ 00000030    68 D8 C6 00 B0 1A C6 D4 A5 EC 5A 59 3A E2 4D 00    hØÆ.°.ÆÔ¥ìZY:âM.
+ 00000040    A4 03 47 00 E0 2B 46                               ¤.G.à+F
+```
