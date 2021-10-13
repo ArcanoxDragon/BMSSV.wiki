@@ -16,11 +16,11 @@ A SaveDataEntry whose value is a Tuple consisting of two value types: Point and 
 | Name             | Length     | Data Type    |
 |:---------------- |:----------:|:------------:|
 | Name             | ```0x??``` | ```String``` |
-| Data Type        | ```0x08``` | ```UInt32``` |
+| Data Type        | ```0x08``` | ```UInt64``` |
 | Count            | ```0x04``` | ```UInt32``` |
-| Tuple Value 1 ID | ```0x08``` | ```UInt32``` |
+| Tuple Value 1 ID | ```0x08``` | ```UInt64``` |
 | Tuple Value 1    | ```0x08``` | ```Point```  |
-| Tuple Value 2 ID | ```0x08``` | ```UInt32``` |
+| Tuple Value 2 ID | ```0x08``` | ```UInt64``` |
 | Tuple Value 2    | ```0x08``` | ```Point```  |
 
 ### Point
