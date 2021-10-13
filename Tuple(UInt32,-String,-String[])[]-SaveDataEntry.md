@@ -1,11 +1,13 @@
 A SaveDataEntry whose value contains a Tuple array consisting of Tuples with three value types: UInt32, String, and String[]. The name is null-terminated and the Data Type is `4D E6 1C A4 71 BE DC D2`. This data type is known to appear in:
 
 * common.bmssv
-  * MISSION_LOG:EventsList SaveDataGroup
-  * MISSION_LOG:TutosList SaveDataGroup
+  * MISSION_LOG SaveDataGroup
+    * MISSION_LOG:EventsList
+    * MISSION_LOG:TutosList
 * pkprfl.bmssv
-  * MISSION_LOG:EventsList SaveDataGroup
-  * MISSION_LOG:TutosList SaveDataGroup
+  * MISSION_LOG SaveDataGroup
+    * MISSION_LOG:EventsList
+    * MISSION_LOG:TutosList
 
 
 | Name      | Length     | Data Type                               |
