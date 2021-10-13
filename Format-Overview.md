@@ -13,7 +13,7 @@ See also:
 <br />
 
 ## Header
-The header is 32 bytes long. The first 8 bytes seem to be some kind of ID. The rest of the data is the same until offset `0x14`. The following 4 bytes appear to be a number. The ID for common.bmssv, pkprfl.bmss, and samus.bmssv all use ID bytes `D0 BE 2F 66 27 8B C8 19` and offset `0x14` has a value of `02 00 00 00`. userdata.bmssv uses an ID of `6C 83 AF 6F 9C A8 5C 5A` and offset `0x14` has a value of `01 00 00 00`.
+The header is 32 bytes long. The first 8 bytes seem to be some kind of ID. The rest of the data is the same until offset `0x14`. The following 4 bytes appear to be a number. The ID for common.bmssv, pkprfl.bmssv, and samus.bmssv all use ID bytes `D0 BE 2F 66 27 8B C8 19` and offset `0x14` has a value of `02 00 00 00`. userdata.bmssv uses an ID of `6C 83 AF 6F 9C A8 5C 5A` and offset `0x14` has a value of `01 00 00 00`.
 
 | Name    | Length     | Data Type     |
 |:------- |:----------:|:-------------:|
