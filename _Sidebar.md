@@ -1,4 +1,4 @@
 * [Home](https://github.com/KhaosVoid/BMSSV/wiki)
-* BMSSV
+* [BMSSV](https://github.com/KhaosVoid/BMSSV/wiki/Binary-Mercury-Steam-Save)
   * Metroid: Dread
-  * Metroid: Samus Returns
+  * [Metroid: Samus Returns](https://github.com/KhaosVoid/AMSRSE/wiki/Binary-Mercury-Steam-Save)
