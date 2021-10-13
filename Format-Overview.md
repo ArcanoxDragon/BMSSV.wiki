@@ -9,6 +9,7 @@ See also:
 | Header              | ```0x20``` | ```Byte[]``` |
 | SaveDataGroup Count | ```0x04``` | ```UInt32``` |
 | SaveDataGroup[]     | ```0x??``` | ```Byte[]``` |
+| Footer              | ```0x0C``` | ```Byte[]``` |
 
 <br />
 
