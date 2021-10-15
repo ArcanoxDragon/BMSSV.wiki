@@ -24,10 +24,10 @@ A SaveDataEntry whose value is a Tuple consisting of two value types: Point and 
 | Tuple Value 2    | ```0x08``` | ```Point```  |
 
 ### Point
-| Name | Length     | Data Type    |
-|:---- |:----------:|:------------:|
-| X    | ```0x04``` | ```UInt32``` |
-| Y    | ```0x04``` | ```UInt32``` |
+| Name | Length     | Data Type              |
+|:---- |:----------:|:----------------------:|
+| X    | ```0x04``` | ```Single (float32)``` |
+| Y    | ```0x04``` | ```Single (float32)``` |
 
 <br />
 
