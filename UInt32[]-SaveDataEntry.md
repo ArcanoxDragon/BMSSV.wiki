@@ -1,4 +1,4 @@
-A SaveDataEntry whose value is not currently known. It may be an Enum definition or an Array consisting Enum or numerical values. The name is null-terminated and the Data Type is `7E C5 E3 B4 F4 3F 87 24`. This data type is known to appear in:
+A SaveDataEntry whose value contains an array of UInt32 values. The name is null-terminated and the Data Type is `7E C5 E3 B4 F4 3F 87 24`. This data type is known to appear in:
 
 * common.bmssv
   * MINIMAP SaveDataGroup
