@@ -15,7 +15,7 @@ Listed below are the currently identified data types:
 | [Boolean](https://github.com/KhaosVoid/BMSSV/wiki/Boolean-SaveDataEntry) | ```2B 1A 8B 33 DE 7B 0C 6A``` |
 | [MissionLogItem[]](https://github.com/KhaosVoid/BMSSV/wiki/MissionLogItem%5B%5D-SaveDataEntry) | ```4D E6 1C A4 71 BE DC D2``` |
 | [MinimapGlobalIconItem[]](https://github.com/KhaosVoid/BMSSV/wiki/MinimapGlobalIconItem%5B%5D-SaveDataEntry) | ```F0 58 F8 69 AB 5A 36 F9``` |
-| [Tuple<Point, Point>](https://github.com/KhaosVoid/BMSSV/wiki/Tuple(Point,-Point)-SaveDataEntry) | ```BD AA 54 36 5A E5 50 F4``` |
+| [MinimapAreaBox](https://github.com/KhaosVoid/BMSSV/wiki/MinimapAreaBox-SaveDataEntry) | ```BD AA 54 36 5A E5 50 F4``` |
 
 <br />
 
