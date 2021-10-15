@@ -7,6 +7,7 @@ Listed below are the currently identified data types:
 | [SaveDataContainer](https://github.com/KhaosVoid/BMSSV/wiki/Format-Overview#savedatacontainer-format) | ```ED 21 C6 2C 3C 8D 27 D7``` |
 | [String[]](https://github.com/KhaosVoid/BMSSV/wiki/String%5B%5D-SaveDataEntry) | ```25 E0 94 78 B1 D2 6A CF``` |
 | [String](https://github.com/KhaosVoid/BMSSV/wiki/String-SaveDataEntry) | ```E0 D4 E7 13 F7 81 97 79``` |
+| [String](https://github.com/KhaosVoid/BMSSV/wiki/String-SaveDataEntry) | ```F6 EA 0D BA 9B F7 34 BF``` |
 | [Single (float32)](https://github.com/KhaosVoid/BMSSV/wiki/Single-(float32)-SaveDataEntry) | ```51 8A D6 5E BA 59 74 93``` |
 | [UInt32 or Int32?](https://github.com/KhaosVoid/BMSSV/wiki/UInt32-or-Int32%3F-SaveDataEntry) | ```D6 AC 6C D7 94 D8 7C B9``` |
 | [UInt32 or Int32?](https://github.com/KhaosVoid/BMSSV/wiki/UInt32-or-Int32%3F-SaveDataEntry) | ```1D 4F 06 0F 13 3F 1E 29``` |
