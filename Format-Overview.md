@@ -30,9 +30,9 @@ A SaveDataGroup is the top-level group that typically contains one SaveDataConta
 
 | Name                    | Length     | Data Type    |
 |:----------------------- |:----------:|:------------:|
-| SaveDataContainer Count | ```0x04``` | ```UInt32``` |
 | Name                    | ```0x??``` | ```String``` |
 | Data Type               | ```0x08``` | ```UInt64``` |
+| SaveDataContainer Count | ```0x04``` | ```UInt32``` |
 | SaveDataContainer[]     | ```0x??``` | ```Byte[]``` |
 
 <br />
