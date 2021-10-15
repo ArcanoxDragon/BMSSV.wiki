@@ -42,8 +42,8 @@ A SaveDataContainer is what actually houses the array of data entries. While it 
 
 | Name                | Length     | Data Type    |
 |:------------------- |:----------:|:------------:|
-| SaveDataEntry Count | ```0x04``` | ```UInt32``` |
 | Data Type           | ```0x08``` | ```UInt64``` |
+| SaveDataEntry Count | ```0x04``` | ```UInt32``` |
 | SaveDataEntry[]     | ```0x??``` | ```Byte[]``` |
 
 <br />
