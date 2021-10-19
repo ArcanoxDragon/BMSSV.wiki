@@ -1,4 +1,4 @@
-A Property whose value is an AreaBox consisting of two Vector2 values. The key is null-terminated and the Data Type is `BD AA 54 36 5A E5 50 F4`. This data type is known to appear in:
+A Property whose value is an AreaBox consisting of two Vector2 values. The key is null-terminated and the Data Type is `BD AA 54 36 5A E5 50 F4`. This Data Type is known to appear in:
 
 * common.bmssv
   * MINIMAP SaveDataGroup
@@ -13,15 +13,15 @@ A Property whose value is an AreaBox consisting of two Vector2 values. The key i
     * MINIMAP:AreaBox[s090_skybase]
 
 
-| Name      | Length     | Data Type     |
-|:--------- |:----------:|:-------------:|
-| Key       | ```0x??``` | ```String```  |
-| Data Type | ```0x08``` | ```UInt64```  |
-| Count     | ```0x04``` | ```UInt32```  |
-| Min ID    | ```0x08``` | ```UInt64```  |
-| Min       | ```0x08``` | ```Vector2``` |
-| Max ID    | ```0x08``` | ```UInt64```  |
-| Max       | ```0x08``` | ```Vector2``` |
+| Name            | Length     | Data Type     |
+|:--------------- |:----------:|:-------------:|
+| Key             | ```0x??``` | ```String```  |
+| Data Type       | ```0x08``` | ```UInt64```  |
+| Count           | ```0x04``` | ```UInt32```  |
+| Min Property ID | ```0x08``` | ```UInt64```  |
+| Min             | ```0x08``` | ```Vector2``` |
+| Max Property ID | ```0x08``` | ```UInt64```  |
+| Max             | ```0x08``` | ```Vector2``` |
 
 ### Min/Max
 | Name | Length     | Data Type            |
