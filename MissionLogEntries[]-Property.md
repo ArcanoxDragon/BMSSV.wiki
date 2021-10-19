@@ -1,4 +1,4 @@
-A SaveDataEntry whose value contains an array of MissionLogItems. The name is null-terminated and the Data Type is `4D E6 1C A4 71 BE DC D2`. This data type is known to appear in:
+A Property whose value contains an array of MissionLogEntries. The key is null-terminated and the Data Type is `4D E6 1C A4 71 BE DC D2`. This Data Type is known to appear in:
 
 * common.bmssv
   * MISSION_LOG SaveDataGroup
@@ -10,25 +10,25 @@ A SaveDataEntry whose value contains an array of MissionLogItems. The name is nu
     * MISSION_LOG:TutosList
 
 
-| Name      | Length     | Data Type                               |
-|:--------- |:----------:|:---------------------------------------:|
-| Name      | ```0x??``` | ```String```                            |
-| Data Type | ```0x08``` | ```UInt64```                            |
-| Count     | ```0x04``` | ```UInt32```                            |
-| Value     | ```0x??``` | ```MissionLogItem[]``` |
+| Name      | Length     | Data Type                 |
+|:--------- |:----------:|:-------------------------:|
+| Key       | ```0x??``` | ```String```              |
+| Data Type | ```0x08``` | ```UInt64```              |
+| Count     | ```0x04``` | ```UInt32```              |
+| Value     | ```0x??``` | ```MissionLogEntries[]``` |
 
-### MissionLogItem
-| Name             | Length     | Data Type      |
-|:---------------- |:----------:|:--------------:|
-| Count            | ```0x04``` | ```UInt32```   |
-| Tuple Value 1 ID | ```0x08``` | ```UInt64```   |
-| Unknown Value 1  | ```0x04``` | ```UInt32```   |
-| Tuple Value 2 ID | ```0x08``` | ```UInt64```   |
-| Name             | ```0x??``` | ```String```   |
-| Tuple Value 3 ID | ```0x08``` | ```UInt64```   |
-| Dialogue Pages   | ```0x??``` | ```Byte[]```   |
+### MissionLogEntry
+| Name          | Length     | Data Type      |
+|:------------- |:----------:|:--------------:|
+| Count         | ```0x04``` | ```UInt32```   |
+| EntryType ID  | ```0x08``` | ```UInt64```   |
+| EntryType     | ```0x04``` | ```UInt32```   |
+| LabelText ID  | ```0x08``` | ```UInt64```   |
+| LabelText     | ```0x??``` | ```String```   |
+| CaptionIds ID | ```0x08``` | ```UInt64```   |
+| CaptionIds    | ```0x??``` | ```Byte[]```   |
 
-### Dialogue Pages
+### CaptionIds
 | Name  | Length     | Data Type      |
 |:----- |:----------:|:--------------:|
 | Count | ```0x04``` | ```UInt32```   |
