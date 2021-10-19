@@ -1,8 +1,8 @@
-A SaveDataEntry whose value contains a null-terminated string. The name is null-terminated and there appear to be at least two Data Types for this entry. One is `E0 D4 E7 13 F7 81 97 79` while the other is `F6 EA 0D BA 9B F7 34 BF`.
+A Property whose value contains a null-terminated string. The key is null-terminated and there appear to be at least two Data Types for this entry. One is `E0 D4 E7 13 F7 81 97 79` while the other is `F6 EA 0D BA 9B F7 34 BF`.
 
 | Name      | Length     | Data Type    |
 |:--------- |:----------:|:------------:|
-| Name      | ```0x??``` | ```String``` |
+| Key       | ```0x??``` | ```String``` |
 | Data Type | ```0x08``` | ```UInt64``` |
 | Value     | ```0x??``` | ```String``` |
 
