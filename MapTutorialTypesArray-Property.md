@@ -14,6 +14,15 @@ A Property whose value contains an array of MapTutorialTypes enum values. The ke
 
 <br />
 
+### MapTutorialTypes Enum
+| Name  | Value |
+|:----- |:-----:|
+| Type0 | 0     |
+| Type1 | 1     |
+| Type2 | 2     |
+
+<br />
+
 ## Sample Data
 ```
  Offset      00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F    Decoded Text
