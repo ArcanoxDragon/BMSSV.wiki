@@ -1,4 +1,4 @@
-A Property whose value contains an array of GlobalMapIcons. The key is null-terminated and the Data Type is `F0 58 F8 69 AB 5A 36 F9`. This data type is known to appear in:
+A Property whose value contains an array of GlobalMapIcons. The key is null-terminated and the Data Type is `F0 58 F8 69 AB 5A 36 F9`. This Data Type is known to appear in:
 
 * common.bmssv
   * MINIMAP SaveDataGroup
@@ -25,13 +25,13 @@ A Property whose value contains an array of GlobalMapIcons. The key is null-term
 | Value | ```0x??``` | ```GlobalMapIcon[]``` |
 
 ### GlobalMapIcon
-| Name        | Length     | Data Type     |
-|:----------- |:----------:|:-------------:|
-| Count       | ```0x04``` | ```UInt32```  |
-| Id ID       | ```0x08``` | ```UInt64```  |
-| Id          | ```0x??``` | ```String```  |
-| Position ID | ```0x08``` | ```UInt64```  |
-| Position    | ```0x08``` | ```Vector2``` |
+| Name                 | Length     | Data Type     |
+|:-------------------- |:----------:|:-------------:|
+| Count                | ```0x04``` | ```UInt32```  |
+| Id Property ID       | ```0x08``` | ```UInt64```  |
+| Id                   | ```0x??``` | ```String```  |
+| Position Property ID | ```0x08``` | ```UInt64```  |
+| Position             | ```0x08``` | ```Vector2``` |
 
 ### Position
 | Name | Length     | Data Type            |
