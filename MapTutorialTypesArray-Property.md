@@ -1,4 +1,4 @@
-A Property whose value contains an array of MapTutorialTypes enum values. The key is null-terminated and the Data Type is `7E C5 E3 B4 F4 3F 87 24`. This data type is known to appear in:
+A Property whose value contains an array of MapTutorialTypes enum values. The key is null-terminated and the Data Type is `7E C5 E3 B4 F4 3F 87 24`. This Data Type is known to appear in:
 
 * common.bmssv
   * MINIMAP SaveDataGroup
