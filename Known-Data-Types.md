@@ -3,8 +3,8 @@ Listed below are the currently identified data types:
 
 | Data Type         | Byte Value                    |
 |:----------------- |:----------------------------- |
-| [SaveDataGroup](https://github.com/KhaosVoid/BMSSV/wiki/Format-Overview#savedatagroup-format) | ```BD 14 06 45 6F 93 A3 F7``` |
-| [SaveDataContainer](https://github.com/KhaosVoid/BMSSV/wiki/Format-Overview#savedatacontainer-format) | ```ED 21 C6 2C 3C 8D 27 D7``` |
+| [Section](https://github.com/KhaosVoid/BMSSV/wiki/Format-Overview#section-format) | ```BD 14 06 45 6F 93 A3 F7``` |
+| [PropertyDictionary](https://github.com/KhaosVoid/BMSSV/wiki/Format-Overview#propertydictionary-format) | ```ED 21 C6 2C 3C 8D 27 D7``` |
 | [String[]](https://github.com/KhaosVoid/BMSSV/wiki/String%5B%5D-SaveDataEntry) | ```25 E0 94 78 B1 D2 6A CF``` |
 | [String](https://github.com/KhaosVoid/BMSSV/wiki/String-SaveDataEntry) | ```E0 D4 E7 13 F7 81 97 79``` |
 | [String](https://github.com/KhaosVoid/BMSSV/wiki/String-SaveDataEntry) | ```F6 EA 0D BA 9B F7 34 BF``` |
