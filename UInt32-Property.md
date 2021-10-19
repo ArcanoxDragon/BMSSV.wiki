@@ -1,8 +1,8 @@
-A SaveDataEntry whose value is a 4-byte Int32 value. The name is null-terminated and the Data Type is `D6 AC 6C D7 94 D8 7C B9`.
+A Property whose value is a 4-byte UInt32 value. The key is null-terminated and the Data Type is `D6 AC 6C D7 94 D8 7C B9`.
 
 | Name      | Length     | Data Type    |
 |:--------- |:----------:|:------------:|
-| Name      | ```0x??``` | ```String``` |
+| Key       | ```0x??``` | ```String``` |
 | Data Type | ```0x08``` | ```UInt64``` |
 | Value     | ```0x04``` | ```UInt32``` |
 
