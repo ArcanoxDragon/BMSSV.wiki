@@ -1,4 +1,4 @@
-A SaveDataEntry whose value is an AreaBox consisting of two Point values. The name is null-terminated and the Data Type is `BD AA 54 36 5A E5 50 F4`. This data type is known to appear in:
+A Property whose value is an AreaBox consisting of two Vector2 values. The key is null-terminated and the Data Type is `BD AA 54 36 5A E5 50 F4`. This data type is known to appear in:
 
 * common.bmssv
   * MINIMAP SaveDataGroup
@@ -13,21 +13,21 @@ A SaveDataEntry whose value is an AreaBox consisting of two Point values. The na
     * MINIMAP:AreaBox[s090_skybase]
 
 
-| Name             | Length     | Data Type    |
-|:---------------- |:----------:|:------------:|
-| Name             | ```0x??``` | ```String``` |
-| Data Type        | ```0x08``` | ```UInt64``` |
-| Count            | ```0x04``` | ```UInt32``` |
-| Tuple Value 1 ID | ```0x08``` | ```UInt64``` |
-| Value1           | ```0x08``` | ```Point```  |
-| Tuple Value 2 ID | ```0x08``` | ```UInt64``` |
-| Value2           | ```0x08``` | ```Point```  |
+| Name      | Length     | Data Type     |
+|:--------- |:----------:|:-------------:|
+| Key       | ```0x??``` | ```String```  |
+| Data Type | ```0x08``` | ```UInt64```  |
+| Count     | ```0x04``` | ```UInt32```  |
+| Min ID    | ```0x08``` | ```UInt64```  |
+| Min       | ```0x08``` | ```Vector2``` |
+| Max ID    | ```0x08``` | ```UInt64```  |
+| Max       | ```0x08``` | ```Vector2``` |
 
-### Point
-| Name | Length     | Data Type              |
-|:---- |:----------:|:----------------------:|
-| X    | ```0x04``` | ```Single (float32)``` |
-| Y    | ```0x04``` | ```Single (float32)``` |
+### Min/Max
+| Name | Length     | Data Type            |
+|:---- |:----------:|:--------------------:|
+| X    | ```0x04``` | ```Single (float)``` |
+| Y    | ```0x04``` | ```Single (float)``` |
 
 <br />
 
