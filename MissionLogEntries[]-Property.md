@@ -18,15 +18,15 @@ A Property whose value contains an array of MissionLogEntries. The key is null-t
 | Value     | ```0x??``` | ```MissionLogEntries[]``` |
 
 ### MissionLogEntry
-| Name          | Length     | Data Type      |
-|:------------- |:----------:|:--------------:|
-| Count         | ```0x04``` | ```UInt32```   |
-| EntryType ID  | ```0x08``` | ```UInt64```   |
-| EntryType     | ```0x04``` | ```UInt32```   |
-| LabelText ID  | ```0x08``` | ```UInt64```   |
-| LabelText     | ```0x??``` | ```String```   |
-| CaptionIds ID | ```0x08``` | ```UInt64```   |
-| CaptionIds    | ```0x??``` | ```Byte[]```   |
+| Name                   | Length     | Data Type      |
+|:---------------------- |:----------:|:--------------:|
+| Count                  | ```0x04``` | ```UInt32```   |
+| EntryType Property ID  | ```0x08``` | ```UInt64```   |
+| EntryType              | ```0x04``` | ```UInt32```   |
+| LabelText Property ID  | ```0x08``` | ```UInt64```   |
+| LabelText              | ```0x??``` | ```String```   |
+| CaptionIds Property ID | ```0x08``` | ```UInt64```   |
+| CaptionIds             | ```0x??``` | ```Byte[]```   |
 
 ### CaptionIds
 | Name  | Length     | Data Type      |
